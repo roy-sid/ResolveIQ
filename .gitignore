@@ -1,0 +1,14 @@
+# Private development documentation
+decisions.md
+interview_qa.md
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
