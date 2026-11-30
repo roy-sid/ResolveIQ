@@ -5,6 +5,7 @@ interview_qa.md
 # Environment variables and secrets
 .env
 .env.*
+!.env.example
 
 # Python virtual environment
 .venv/
